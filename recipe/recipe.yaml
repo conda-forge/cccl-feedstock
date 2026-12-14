@@ -6,7 +6,7 @@ schema_version: 1
 
 context:
   name: cccl
-  version: "3.5.0"
+  version: "3.6.0"
 
 package:
   name: ${{ name|lower }}
@@ -14,7 +14,7 @@ package:
 
 source:
   url: https://github.com/NVIDIA/cccl/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: d15dedf5ae235a33297708091544729b6c623c4164e38d2343615818c77e99dd
+  sha256: e5967d366e3c0a05e4983e1a369b3a266c2fc8d81414ecc9a40c6f3451c973bb
 
 build:
   number: 0
